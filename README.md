@@ -2,6 +2,12 @@
 
 这里维护 MKAgent 使用的 Orca 插件目录。客户端默认读取 `main` 分支的 [orca-catalog.json](./orca-catalog.json)。[orca-marketplace.json](./orca-marketplace.json) 供只支持旧版格式的客户端使用。
 
+## 收录范围
+
+本市场收录 [Orca 官方目录](https://github.com/stablyai/orca-plugins/tree/1f83362d55dffd628a94405e9048ddf0426067bb) 的 46 个插件。每个条目保留原始插件标识、仓库、发布记录和内容校验值，插件代码由原仓库提供，授权以各插件自己的许可证为准。
+
+兼容目录仅保留原版旧目录中与当前目录对应的 5 个插件。鸿蒙版另行读取 [Orca 社区目录](https://github.com/stablyai/orca-community-plugins)，社区插件保留独立的来源和发布者信息。
+
 ## 添加来源
 
 在支持 Orca 插件目录的客户端中选择「插件 → 来源」，填写仓库地址 `https://github.com/HanversionOvO/MKAgent-PluginMarket.git`，分支为 `main`。已内置本市场的 MKAgent 无需重复添加。
